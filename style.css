@@ -1,0 +1,367 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.sky {
+    position: relative;
+    margin: 0;
+    margin-bottom: -10PX;
+}
+
+.sky-img {
+    /* max-width: 100%;
+    align-items: center;
+    justify-content: center;
+    max-height: fit-content; */
+    width: 100vw;
+    height: 40vh;
+    object-fit: cover;
+    position: relative;
+}
+
+.plane {
+    position: absolute;
+    height: 100px;
+    /* bottom: 543px; */
+    top: 30px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: femwalker;
+    animation-duration: 3s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+    z-index: 99999;
+
+}
+
+@keyframes plane {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1400px, 0);
+    }
+}
+
+
+.house {
+    width: 100vw;
+     position: absolute;
+    top: 20px;
+    position: absolute;
+    
+    left: 0;
+    width: 100%;
+    
+    z-index: 090;
+}
+
+.walk-path {
+    position: absolute;
+    margin: 0;
+    left: 0;
+    margin-top: 0;
+    width: 100vw;
+    height: 3.3vh;
+    background-color: #26c12e;
+}
+
+.fem-walker {
+    position: absolute;
+    height: 170px;
+    bottom: 543px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: femwalker;
+    animation-duration: 16s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+    z-index: 9999;
+}
+
+@keyframes femwalker {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1650px, 0);
+    }
+}
+
+.male-walker {
+    position: absolute;
+    height: 170px;
+    bottom: 543px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: malewalker;
+    animation-duration: 15s;
+    animation-delay: 0.5s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+    z-index: 9999;
+}
+
+@keyframes malewalker {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+/* .road-img {
+    position: absolute;
+    width: 100px;
+    height: 500px;
+} */
+.road1 {
+    /* position: relative; */
+}
+
+.taxi1 {
+    position: absolute;
+    z-index: 9999;
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: malewalker;
+    animation-duration: 11s;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+@keyframes taxi1 {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+.taxi1 img {
+    width: 160px;
+    position: fixed;
+    top: 1208px;
+
+
+}
+
+.bike {
+    position: absolute;
+    z-index: 9999;
+
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bike;
+    animation-duration: 9s;
+    animation-delay: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+@keyframes bike {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+.lorry img {
+    width: 3px;
+    height: 1px;
+
+}
+
+.lorry {
+    width: 170px;
+    height: 170px;
+    position: absolute;
+    z-index: 998;
+    top: 500px;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: lorry;
+    animation-duration: 5s;
+    animation-delay: 0.2s;
+    animation-iteration-count: infinite;
+    animation-direction: reverse;
+    animation-fill-mode: none;
+}
+
+@keyframes lorry {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+.road-img {
+    /* width: 100%;
+    height: 240px; */
+     width: 100vw;
+    height: 26vh;
+    position: absolute;
+    top: 411px;
+}
+
+.middle-road {
+    position: absolute;
+    background-color: #313030;
+    width: 100vw;
+    height: 80px;
+    top: 650px;
+}
+
+
+.light {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 510px;
+    left: 20%;
+    z-index: 9999;
+}
+
+.light2 {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 510px;
+    left: 80%;
+    z-index: 9999;
+}
+
+.light3 {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 510px;
+    left: 50%;
+    z-index: 9999;
+}
+
+.one-way {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    top: 500px;
+    left: 20%;
+    z-index: 9999;
+}
+
+.one-way2 {
+    position: absolute;
+    width: 240px;
+    height: 240px;
+    top: 500px;
+    left: 80%;
+    z-index: 99999;
+}
+
+.road-img2 {
+    /* width: 100%;
+    height: 242.8px; */
+       width: 100vw;
+    height: 26vh;
+    position: absolute;
+    top: 721px;
+}
+
+.sport-car {
+    position: absolute;
+    top: 848px;
+    width: 230px;
+    z-index: 9999;
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: sportcar;
+    animation-duration: 4.5s;
+    animation-delay: 0.1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+@keyframes sportcar {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+.power-bike {
+    position: absolute;
+    top: 700px;
+    width: 200px;
+    z-index: 9999;
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: powerbike;
+    animation-duration: 3s;
+    animation-delay: 1.6s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+@keyframes powerbike {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1450px, 0);
+    }
+}
+
+.bicycle {
+    position: absolute;
+    top: 700px;
+    width: 150px;
+    z-index: 9999;
+    position: absolute;
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    animation-name: bicycle;
+    animation-duration: 19s;
+    animation-delay: 1.4s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-fill-mode: none;
+}
+
+@keyframes bicycle {
+    from {
+        transform: translate(0px, 0);
+    }
+
+    to {
+        transform: translate(1420px, 0);
+    }
+}
+
+.audio {
+    position: absolute;
+    z-index: 9999;
+
+
+}
