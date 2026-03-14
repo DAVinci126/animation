@@ -11,10 +11,7 @@
 }
 
 .sky-img {
-    /* max-width: 100%;
-    align-items: center;
-    justify-content: center;
-    max-height: fit-content; */
+    
     width: 100vw;
     height: 40vh;
     object-fit: cover;
@@ -24,7 +21,7 @@
 .plane {
     position: absolute;
     height: 100px;
-    /* bottom: 543px; */
+    
     top: 30px;
     animation: name duration timing-function delay iteration-count direction fill-mode;
     animation-name: femwalker;
@@ -88,7 +85,6 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1650px, 0);
     }
@@ -112,19 +108,12 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1450px, 0);
     }
 }
-
-/* .road-img {
-    position: absolute;
-    width: 100px;
-    height: 500px;
-} */
 .road1 {
-    /* position: relative; */
+  
 }
 
 .taxi1 {
@@ -154,8 +143,6 @@
     width: 160px;
     position: fixed;
     top: 1208px;
-
-
 }
 
 .bike {
@@ -175,7 +162,6 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1450px, 0);
     }
@@ -206,15 +192,12 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1450px, 0);
     }
 }
 
 .road-img {
-    /* width: 100%;
-    height: 240px; */
      width: 100vw;
     height: 26vh;
     position: absolute;
@@ -276,8 +259,6 @@
 }
 
 .road-img2 {
-    /* width: 100%;
-    height: 242.8px; */
        width: 100vw;
     height: 26vh;
     position: absolute;
@@ -303,7 +284,6 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1450px, 0);
     }
@@ -328,7 +308,6 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1450px, 0);
     }
@@ -353,7 +332,6 @@
     from {
         transform: translate(0px, 0);
     }
-
     to {
         transform: translate(1420px, 0);
     }
@@ -362,6 +340,4 @@
 .audio {
     position: absolute;
     z-index: 9999;
-
-
 }
