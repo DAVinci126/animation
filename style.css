@@ -97,7 +97,7 @@
     animation: name duration timing-function delay iteration-count direction fill-mode;
     animation-name: malewalker;
     animation-duration: 15s;
-    animation-delay: 0.5s;
+    animation-delay: 0s;
     animation-iteration-count: infinite;
     animation-direction: reverse;
     animation-fill-mode: none;
